@@ -273,7 +273,7 @@ img, svg {
   display: grid;
   grid-template-columns: 1.1fr 0.9fr;
   gap: 56px;
-  align-items: center;
+  align-items: stretch;
   padding-block: 48px 72px;
 }
 
@@ -351,16 +351,21 @@ img, svg {
 
 .hero__card {
   position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 50%;
   background: #fff;
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
-  padding: 28px;
+  padding: 40px;
   box-shadow: var(--shadow-lg);
   animation: floaty 6s ease-in-out infinite;
 }
 
 .hero__card img {
-  width: 320px;
+  width: 380px;
   height: auto;
 }
 
@@ -389,48 +394,42 @@ img, svg {
   font-size: 0.82rem;
   font-weight: 700;
   box-shadow: var(--shadow-md);
-  animation: floaty 7s ease-in-out infinite;
 }
 
 .float-tag--ia {
-  top: -4%;
+  top: -8%;
   left: -16%;
   color: var(--rojo);
 }
 
 .float-tag--cap {
-  top: -4%;
+  top: -8%;
   right: -16%;
   color: var(--ambar);
-  animation-delay: -1s;
 }
 
 .float-tag--sw {
-  bottom: -4%;
+  bottom: -12%;
   right: -16%;
   color: var(--azul);
-  animation-delay: -2s;
 }
 
 .float-tag--cert {
-  bottom: -4%;
+  bottom: -12%;
   left: -16%;
   color: var(--cian);
-  animation-delay: -3s;
 }
 
 .float-tag--neuro {
-  top: 52%;
+  top: 42%;
   left: -24%;
   color: var(--teal);
-  animation-delay: -4s;
 }
 
 .float-tag--div {
-  top: 52%;
+  top: 42%;
   right: -24%;
   color: var(--noche);
-  animation-delay: -5s;
 }
 
 .hero__stats {
@@ -919,6 +918,20 @@ img, svg {
 
 .ods__badge--red { background: var(--rojo); }
 .ods__badge--teal { background: var(--teal); }
+.ods__badge--blue { background: var(--azul); }
+.ods__badge--amber { background: var(--ambar); }
+
+.ods__tag {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(31, 133, 135, 0.12);
+  color: var(--teal);
+  font-size: 0.68rem;
+  font-weight: 700;
+  vertical-align: middle;
+}
 
 .ods__item strong {
   display: block;
@@ -1148,6 +1161,48 @@ img, svg {
 .social__link svg {
   width: 22px;
   height: 22px;
+}
+
+/* ---------- NuFIED ---------- */
+.nufied__lead {
+  max-width: 860px;
+  margin-bottom: 36px;
+  font-size: 1.06rem;
+  color: var(--ink-soft);
+}
+
+.nufied__objs {
+  list-style: none;
+  display: grid;
+  gap: 14px;
+}
+
+.nufied__objs li {
+  position: relative;
+  padding-left: 18px;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+}
+
+.nufied__objs li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.5em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--teal);
+}
+
+.nufied__objs li strong {
+  color: var(--ink);
+}
+
+.nufied__note {
+  margin-top: 16px;
+  font-size: 0.9rem;
+  color: var(--muted);
 }
 
 /* ---------- Contacto ---------- */
