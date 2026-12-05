@@ -422,13 +422,13 @@ img, svg {
 
 .float-tag--neuro {
   top: 42%;
-  left: -24%;
+  left: -32%;
   color: var(--teal);
 }
 
 .float-tag--div {
   top: 42%;
-  right: -24%;
+  right: -32%;
   color: var(--noche);
 }
 
